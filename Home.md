@@ -18,5 +18,16 @@ There are three ways to authenticate through Gogs API v1. Requests that require 
 #### Basic Authentication
 
 ```shell
-$ curl -u "unknwon" http://try.gogs.io/api/v1/users/unknwon/tokens
+$ curl -u "unknwon" https://try.gogs.io/api/v1/users/unknwon/tokens
 ```
+
+Basic authentication can be used for all Gogs APIs.
+
+#### Access Token
+
+Personal access tokens are easier to manage and used, but are limited for few APIs(e.g. API to generate or get a access token), and they **MUST** be sent in **header**.
+
+```shell
+$ curl -H "Authorization: token ACCESS-TOKEN" https://try.gogs.io/api/v1/user/repos
+```
+
