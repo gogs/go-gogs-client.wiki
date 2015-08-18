@@ -34,7 +34,7 @@ Content-Type: text/html
 ```
 
 ```html
-<p>Hello world gogits/gogs#1 <strong>cool</strong>, and <a href="http://localhost:3000/gogits/gogs/issues/1" rel="nofollow">#1</a>!</p>
+<p>Hello world gogits/gogs#1 <strong>cool</strong>, and <a href="https://try.gogs.io:3000/gogits/gogs/issues/1" rel="nofollow">#1</a>!</p>
 ```
 
 ### Render a Markdown document in raw mode
