@@ -18,5 +18,5 @@ There are three ways to authenticate through Gogs API v1. Requests that require 
 #### Basic Authentication
 
 ```shell
-$ curl -u "username"
+$ curl -u "unknwon" http://try.gogs.io/api/v1/users/unknwon/tokens
 ```
