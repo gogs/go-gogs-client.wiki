@@ -8,7 +8,7 @@
 POST /markdown
 ```
 
-#### Parameters
+##### Parameters
 
 |Name|Type|Description|
 |----|----|-----------|
@@ -16,7 +16,7 @@ POST /markdown
 |mode|string|The rendering mode, can be empty or `gfm`. In `gfm` mode, Markdown will be rendered with repository context|
 |context|string|The repository context. Only taken into account when rendering mode is `gfm`|
 
-#### Example
+##### Example
 
 ```json
 {
@@ -26,7 +26,7 @@ POST /markdown
 }
 ```
 
-#### Response
+##### Response
 
 ```
 Status: 200 OK
@@ -43,11 +43,11 @@ Content-Type: text/html
 POST /markdown/raw
 ```
 
-#### Parameters
+##### Parameters
 
 The raw API takes a Markdown document as plaintext(`text/plain`) and renders it as plain Markdown without a repository context.
 
-#### Response
+##### Response
 
 ```
 Status: 200 OK
