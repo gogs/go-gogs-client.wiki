@@ -77,11 +77,11 @@ Content-Type: application/json
 
 ## List access tokens for a user
 
+List access tokens requires that you are authenticated via basic authentication.
+
 ```
 GET /users/:username/tokens
 ```
-
-> Request **must** provide basic authentication.
 
 ##### Response
 
@@ -101,4 +101,34 @@ Content-Type: application/json
     "sha1": "dd8b56a38a61dc6bb240f2b4fe78ec0eb3fc2a0b"
   }
 ]
+```
+
+## Create a access token
+
+Create a access token requires that you are authenticated via basic authentication.
+
+```
+POST /users/:username/tokens
+```
+
+##### Input
+
+```json
+{
+    "name": "gogs"
+}
+```
+
+##### Response
+
+```
+Status: 201 Created
+Content-Type: application/json
+```
+
+```json
+{
+  "name": "gogs",
+  "sha1": "61d40add61894c11b14049b5ab189dc8f0500aef"
+}
 ```
