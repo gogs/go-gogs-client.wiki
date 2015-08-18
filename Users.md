@@ -74,3 +74,31 @@ Content-Type: application/json
   "avatar_url": "/avatars/1"
 }
 ```
+
+## List access tokens for a user
+
+```
+GET /users/:username/tokens
+```
+
+> Request **must** provide basic authentication.
+
+##### Response
+
+```
+Status: 200 OK
+Content-Type: application/json
+```
+
+```json
+[
+  {
+    "name": "how are you?",
+    "sha1": "91e52ff55460eeb247e6423c8ca6e770263cdd8d"
+  },
+  {
+    "name": "hi",
+    "sha1": "dd8b56a38a61dc6bb240f2b4fe78ec0eb3fc2a0b"
+  }
+]
+```
