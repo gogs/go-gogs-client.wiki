@@ -19,7 +19,7 @@ GET /users/search
 $ curl https://try.gogs.io/api/v1/users/search?q=u&limit=5
 ```
 
-Search without providing basic authentication or access token will result empty `email` field for anti-spam purpose.
+**Request without providing basic authentication or access token will result empty `email` field for anti-spam purpose.**
 
 ##### Response
 
@@ -30,22 +30,12 @@ Content-Type: application/json
 
 ```json
 {
-  "data": [
-    {
-      "id": 1,
-      "username": "unknwon",
-      "full_name": "",
-      "email": "u@gogs.io",
-      "avatar_url": "/avatars/1"
-    },
-    {
-      "id": 4,
-      "username": "user1",
-      "full_name": "",
-      "email": "user1@user.com",
-      "avatar_url": "/avatars/4"
-    }
-  ],
-  "ok": true
+  "id": 1,
+  "username": "unknwon",
+  "full_name": "",
+  "email": "u@gogs.io",
+  "avatar_url": "/avatars/1"
 }
 ```
+
+**Request without providing basic authentication or access token will result empty `email` field for anti-spam purpose.**
