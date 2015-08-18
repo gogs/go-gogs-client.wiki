@@ -2,6 +2,20 @@
 
 ## Markdown
 
+### Render an arbitrary Markdown document
+
+```
+POST /markdown
+```
+
+#### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|text|string|**Required** The Markdown text to render|
+|mode|string|The rendering mode, can be empty or `gfm`.
+in `gfm` mode, Markdown will be rendered with repository context|
+
 ### Render a Markdown document in raw mode
 
 ```
