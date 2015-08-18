@@ -9,4 +9,4 @@ If you have any questions or concern, please [file an issue](https://github.com/
 
 ### Current Version
 
-All Gogs APIs are under **v1** with request path `/api/v1`.
+All Gogs APIs are under **v1** using request path prefix `/api/v1`.
