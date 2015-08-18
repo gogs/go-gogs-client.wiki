@@ -11,6 +11,10 @@ If you have any questions or concern, please [file an issue](https://github.com/
 
 All Gogs APIs are under **v1** using request path prefix `/api/v1`.
 
+### Parameters
+
+Parameters of all requests use POST method can be passed through a normal HTML form or JSON data, but sending JSON is recommended.
+
 ### Authentication
 
 There are three ways to authenticate through Gogs API v1. Requests that require authentication will return `404 Not Found`, instead of `403 Forbidden`, in some places. This is to prevent the accidental leakage of private repositories to unauthorized users.
