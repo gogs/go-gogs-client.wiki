@@ -13,8 +13,29 @@ POST /markdown
 |Name|Type|Description|
 |----|----|-----------|
 |text|string|**Required** The Markdown text to render|
-|mode|string|The rendering mode, can be empty or `gfm`.
-in `gfm` mode, Markdown will be rendered with repository context|
+|mode|string|The rendering mode, can be empty or `gfm`. In `gfm` mode, Markdown will be rendered with repository context|
+|context|string|The repository context. Only taken into account when rendering mode is `gfm`|
+
+#### Example
+
+```json
+{
+  "text": "Hello world gogits/gogs#1 **cool**, and #1!",
+  "mode": "gfm",
+  "context": "gogits/gogs"
+}
+```
+
+#### Response
+
+```
+Status: 200 OK
+Content-Type: text/html
+```
+
+```html
+<p>Hello world gogits/gogs#1 <strong>cool</strong>, and <a href="http://localhost:3000/gogits/gogs/issues/1" rel="nofollow">#1</a>!</p>
+```
 
 ### Render a Markdown document in raw mode
 
