@@ -10,3 +10,13 @@ If you have any questions or concern, please [file an issue](https://github.com/
 ### Current Version
 
 All Gogs APIs are under **v1** using request path prefix `/api/v1`.
+
+### Authentication
+
+There are three ways to authenticate through Gogs API v1. Requests that require authentication will return `404 Not Found`, instead of `403 Forbidden`, in some places. This is to prevent the accidental leakage of private repositories to unauthorized users.
+
+#### Basic Authentication
+
+```shell
+$ curl -u "username"
+```
