@@ -111,7 +111,13 @@ Create a access token requires that you are authenticated via basic authenticati
 POST /users/:username/tokens
 ```
 
-##### Input
+##### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|name|string|**Required** Name of access token|
+
+##### Example
 
 ```json
 {
