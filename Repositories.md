@@ -63,3 +63,18 @@ Content-Type: application/json
   }
 ]
 ```
+
+## Create
+
+Create a new repository for the authenticated user.
+
+```
+POST /user/repos
+```
+
+Create a new repository in this organization. The authenticated user must be a **owner** of the specified organization.
+
+```
+POST /orgs/:org/repos
+```
+
