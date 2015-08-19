@@ -10,8 +10,6 @@ This includes repositories owned by the authenticated user, repositories where t
 GET /user/repos
 ```
 
-> Request without providing basic authentication or access token will result empty `email` field for anti-spam purpose.
-
 ##### Parameters
 
 |Name|Type|Description|
