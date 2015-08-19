@@ -2,6 +2,7 @@
 
 ## Search users
 
+> Request without providing basic authentication or access token will result empty `email` field for anti-spam purpose.
 ```
 GET /users/search
 ```
@@ -18,8 +19,6 @@ GET /users/search
 ```
 $ curl https://try.gogs.io/api/v1/users/search?q=u&limit=5
 ```
-
-> Request without providing basic authentication or access token will result empty `email` field for anti-spam purpose.
 
 ##### Response
 
