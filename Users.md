@@ -13,7 +13,7 @@ GET /users/search
 |Name|Type|Description|
 |----|----|-----------|
 |q|string|**Required** Keyword of username|
-|limit|int|Limit number of search results, default is **10**|
+|limit|int|Limit number of search results. Default is **10**|
 
 ##### Example
 
