@@ -2,11 +2,11 @@
 
 ## Search users
 
-> Request without providing basic authentication or access token will result empty `email` field for anti-spam purpose.
-
 ```
 GET /users/search
 ```
+
+> Request without providing basic authentication or access token will result empty `email` field for anti-spam purpose.
 
 ##### Parameters
 
