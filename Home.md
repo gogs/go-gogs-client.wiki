@@ -35,3 +35,6 @@ Personal access tokens are easier to manage and use, but except for few APIs(e.g
 $ curl -H "Authorization: token ACCESS-TOKEN" https://try.gogs.io/api/v1/user/repos
 ```
 
+### Notes
+
+- The style of documentation is heavily influenced by [GitHub Developer](https://developer.github.com/).
