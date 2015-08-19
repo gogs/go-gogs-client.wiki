@@ -86,8 +86,46 @@ POST /orgs/:org/repos
 |description|string|A short description of the repository|
 |private|bool|Either `true` to create a private repository, or `false` to create a public one. Default is `false`|
 |auto_init|bool|Pass `true` to create an initial commit with README. Default is `false`|
-|gitignore|string|Desired [language or platform .gitignore template](https://github.com/gogits/gogs/tree/master/conf/gitignore) to apply. Use the name of the template. For example, "Google Go".|
+|gitignore|string|Desired [language .gitignore template](https://github.com/gogits/gogs/tree/master/conf/gitignore) to apply. Use the name of the template. For example, "Google Go".|
 |license|string|Desired [LICENSE template](https://github.com/gogits/gogs/tree/master/conf/license) to apply. Use the name of the template. For example, "Apache v2 License" or "MIT License".|
 
 ##### Example
 
+```json
+{
+  "name": "Hello-World",
+  "description": "This is your first repository",
+  "private": false
+}
+```
+
+##### Response
+
+```
+Status: 201 Created
+Content-Type: application/json
+```
+
+```json
+{
+  "id": 27,
+  "owner": {
+    "id": 1,
+    "username": "unknwon",
+    "full_name": "",
+    "email": "u@gogs.io",
+    "avatar_url": "/avatars/1"
+  },
+  "full_name": "unknwon/Hello-World",
+  "private": false,
+  "fork": false,
+  "html_url": "http://localhost:3000/unknwon/Hello-World",
+  "clone_url": "http://localhost:3000/unknwon/hello-world.git",
+  "ssh_url": "jiahuachen@localhost:unknwon/hello-world.git",
+  "permissions": {
+    "admin": true,
+    "push": true,
+    "pull": true
+  }
+}
+```
