@@ -85,9 +85,19 @@ POST /orgs/:org/repos
 |name|string|**Required** The name of the repository|
 |description|string|A short description of the repository|
 |private|bool|Either `true` to create a private repository, or `false` to create a public one. Default is `false`|
-|auto_init|bool|Pass `true` to create an initial commit with README. Default is `false`|
-|gitignore|string|Desired [language .gitignore template](https://github.com/gogits/gogs/tree/master/conf/gitignore) to apply. Use the name of the template. For example, "Go".|
+|auto_init|bool|Pass `true` to create an initial commit with README, .gitignore and LICENSE. Default is `false`|
+|gitignores|string|Desired [language .gitignore templates](https://github.com/gogits/gogs/tree/master/conf/gitignore) to apply. Use the name of the templates. For example, "Go" or "Go,SublimeText".|
 |license|string|Desired [LICENSE template](https://github.com/gogits/gogs/tree/master/conf/license) to apply. Use the name of the template. For example, "Apache v2 License" or "MIT License".|
+|readme|string|Desired README template to apply. Use the name of the template. If you have created file on your corresponding `custom/readme/My README`, then use "My README". Default is `Default`|
+
+##### Litte notes on README template
+
+Currently, you can use following placeholder for corresponding values of repository:
+
+- `{Name}`: Repository name
+- `{Description}`: Repository description
+- `{CloneURL.SSH}`: Repository SSH clone address
+- `{CloneURL.HTTPS}`: Repository HTTP/HTTPS clone address
 
 ##### Example
 
