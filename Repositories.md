@@ -86,7 +86,7 @@ POST /orgs/:org/repos
 |description|string|A short description of the repository|
 |private|bool|Either `true` to create a private repository, or `false` to create a public one. Default is `false`|
 |auto_init|bool|Pass `true` to create an initial commit with README. Default is `false`|
-|gitignore|string|Desired [language .gitignore template](https://github.com/gogits/gogs/tree/master/conf/gitignore) to apply. Use the name of the template without extension. For example, "Google Go".|
+|gitignore|string|Desired [language .gitignore template](https://github.com/gogits/gogs/tree/master/conf/gitignore) to apply. Use the name of the template. For example, "Go".|
 |license|string|Desired [LICENSE template](https://github.com/gogits/gogs/tree/master/conf/license) to apply. Use the name of the template. For example, "Apache v2 License" or "MIT License".|
 
 ##### Example
