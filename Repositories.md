@@ -88,9 +88,11 @@ POST /orgs/:org/repos
 |auto_init|bool|Pass `true` to create an initial commit with README, .gitignore and LICENSE. Default is `false`|
 |gitignores|string|Desired [language .gitignore templates](https://github.com/gogits/gogs/tree/master/conf/gitignore) to apply. Use the name of the templates. For example, "Go" or "Go,SublimeText".|
 |license|string|Desired [LICENSE template](https://github.com/gogits/gogs/tree/master/conf/license) to apply. Use the name of the template. For example, "Apache v2 License" or "MIT License".|
-|readme|string|Desired README template to apply. Use the name of the template. If you have created file on your corresponding `custom/readme/My README`, then use "My README". Default is `Default`|
+|readme|string|Desired README template to apply. Use the name of the template. Default is `Default`|
 
 ##### Litte notes on README template
+
+If you have created file on your corresponding `custom/readme/My README`, then use "My README".
 
 Currently, you can use following placeholder for corresponding values of repository:
 
