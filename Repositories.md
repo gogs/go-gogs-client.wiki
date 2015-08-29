@@ -1,6 +1,8 @@
 # Repositories
 
-## List your repositories
+## Repositories
+
+### List your repositories
 
 List repositories that are accessible to the authenticated user.
 
@@ -64,7 +66,7 @@ Content-Type: application/json
 ]
 ```
 
-## Create
+### Create
 
 Create a new repository for the authenticated user.
 
@@ -141,3 +143,7 @@ Content-Type: application/json
   }
 }
 ```
+
+## Webhooks
+
+### List hooks
