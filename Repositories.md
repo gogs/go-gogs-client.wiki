@@ -2,6 +2,81 @@
 
 ## Search repositories
 
+```
+GET /repos/search
+```
+
+##### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|q|string|**Required** Keyword of username|
+|uid|int|User ID to specify search whose repositories. Default is **0** and search all repositories|
+|limit|int|Limit number of search results. Default is **10**|
+
+##### Example
+
+```
+$ curl https://try.gogs.io/api/v1/repos/search?q=u&uid=1&limit=5
+```
+
+##### Response
+
+```
+Status: 200 OK
+Content-Type: application/json
+```
+
+```json
+{
+  "data": [
+    {
+      "id": 1717,
+      "owner": {
+        "id": 0,
+        "username": "",
+        "full_name": "",
+        "email": "",
+        "avatar_url": ""
+      },
+      "full_name": "unknwon/Issue-966",
+      "private": false,
+      "fork": false,
+      "html_url": "",
+      "clone_url": "",
+      "ssh_url": "",
+      "permissions": {
+        "admin": false,
+        "push": false,
+        "pull": false
+      }
+    },
+    {
+      "id": 154,
+      "owner": {
+        "id": 0,
+        "username": "",
+        "full_name": "",
+        "email": "",
+        "avatar_url": ""
+      },
+      "full_name": "unknwon/issue935",
+      "private": false,
+      "fork": false,
+      "html_url": "",
+      "clone_url": "",
+      "ssh_url": "",
+      "permissions": {
+        "admin": false,
+        "push": false,
+        "pull": false
+      }
+    }
+  ],
+  "ok": true
+}
+```
+
 ## List your repositories
 
 List repositories that are accessible to the authenticated user.
@@ -143,3 +218,68 @@ Content-Type: application/json
   }
 }
 ```
+
+## Migrate
+
+Migrate a repository from other Git hosting sources for the authenticated user. 
+
+```
+POST /repos/migrate
+```
+
+To migrate a repository for a organization, the authenticated user must be a **owner** of the specified organization.
+
+##### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|`clone_addr`|string|**Required** Remote Git address (HTTP/HTTPS URL or local path)|
+|`auth_username`|string|Authorization username|
+|`auth_password`|string|Authorization password|
+|`uid`|int|**Required** User ID who takes ownership of this repository|
+|`repo_name`|string|**Required** Repository name|
+|`mirror`|bool|Repository will be a mirror. Default is **false**|
+|`private`|bool|Repository will be private. Default is **false**|
+|`description`|string|Repository description|
+
+##### Example
+
+```json
+{
+  "clone_addr": "https://github.com/Unknwon/macaron",
+  "uid": 1,
+  "repo_name": "hello-macaron"
+}
+```
+
+##### Response
+
+```
+Status: 201 Created
+Content-Type: application/json
+```
+
+```json
+{
+  "id": 19,
+  "owner": {
+    "id": 1,
+    "username": "unknwon",
+    "full_name": "",
+    "email": "u@gogs.io",
+    "avatar_url": "//1.gravatar.com/avatar/d8b2871cdac01b57bbda23716cc03b96"
+  },
+  "full_name": "unknwon/hello-macaron",
+  "private": false,
+  "fork": false,
+  "html_url": "http://localhost:3000/unknwon/hello-macaron",
+  "clone_url": "http://localhost:3000/unknwon/hello-macaron.git",
+  "ssh_url": "unknwon@localhost:unknwon/hello-macaron.git",
+  "permissions": {
+    "admin": true,
+    "push": true,
+    "pull": true
+  }
+}
+```
+
