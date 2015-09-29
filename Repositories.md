@@ -152,7 +152,7 @@ POST /user/repos
 Create a new repository in this organization. The authenticated user must be a **owner** of the specified organization.
 
 ```
-POST /orgs/:org/repos
+POST /org/:org/repos
 ```
 
 ##### Parameters
