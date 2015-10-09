@@ -283,3 +283,16 @@ Content-Type: application/json
 }
 ```
 
+## Delete
+
+Deleting a repository requires owner access of repository.
+
+```
+DELETE /repos/:owner/:reponame
+```
+
+##### Response
+
+```
+Status: 204 No Content
+```
