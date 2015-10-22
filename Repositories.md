@@ -283,6 +283,45 @@ Content-Type: application/json
 }
 ```
 
+## Get
+
+Get information of a single repository.
+
+```
+GET /repos/:owner/:reponame
+```
+
+##### Response
+
+```
+Status: 200 OK
+Content-Type: application/json
+```
+
+```json
+{
+  "id": 19,
+  "owner": {
+    "id": 1,
+    "username": "unknwon",
+    "full_name": "",
+    "email": "u@gogs.io",
+    "avatar_url": "//1.gravatar.com/avatar/d8b2871cdac01b57bbda23716cc03b96"
+  },
+  "full_name": "unknwon/hello-macaron",
+  "private": false,
+  "fork": false,
+  "html_url": "http://localhost:3000/unknwon/hello-macaron",
+  "clone_url": "http://localhost:3000/unknwon/hello-macaron.git",
+  "ssh_url": "unknwon@localhost:unknwon/hello-macaron.git",
+  "permissions": {
+    "admin": true,
+    "push": true,
+    "pull": true
+  }
+}
+```
+
 ## Delete
 
 Deleting a repository requires owner access of repository.
