@@ -25,6 +25,29 @@ Content-Type: application/json
 ]
 ```
 
+## Get a single public key
+
+```
+GET /user/keys/:id
+```
+
+##### Response
+
+```
+Status: 200 OK
+Content-Type: application/json
+```
+
+```json
+{
+  "id": 1,
+  "key": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDUbmwBOG5vI8qNCztby5LDc9ozwTuwsqf+1fpuHjT9iQ2Lu9nlKHQJcPSgdrYAcc+88K6o74ayhTAjfajKxkIHnbzZFjidoVZSQDhX5qvl93jvY/Uz390qky0sweW+fspm8pRJL+ofE3QEN5AXAuycq1tgsRT32XC+Ta82Xyv8b3xW+pWbsZzYCzUsZXDe/xWxg1rndXh2BIrmcYf9BMiv9ZJIojJXfuLCeRXl550tDzaMFC0rQ/T5pZjs/lQemtg92MnxnEDi5nhuvDwM4Q8eqCTOXc4BCE7iyIHv+B7rx+0x99ytMh5BSIIGyWTfgTot/AjGVm5aRKJSRFgPBm9N comment with whitespace",
+  "url": "http://localhost:3000/api/v1/user/keys/1",
+  "title": "local",
+  "created_at": "2015-11-18T15:05:43-05:00"
+}
+```
+
 ## List your public keys
 
 ```
@@ -48,29 +71,6 @@ Content-Type: application/json
     "created_at": "2015-11-18T15:05:43-05:00"
   }
 ]
-```
-
-## Get a single public key
-
-```
-GET /user/keys/:id
-```
-
-##### Response
-
-```
-Status: 200 OK
-Content-Type: application/json
-```
-
-```json
-{
-  "id": 1,
-  "key": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQDUbmwBOG5vI8qNCztby5LDc9ozwTuwsqf+1fpuHjT9iQ2Lu9nlKHQJcPSgdrYAcc+88K6o74ayhTAjfajKxkIHnbzZFjidoVZSQDhX5qvl93jvY/Uz390qky0sweW+fspm8pRJL+ofE3QEN5AXAuycq1tgsRT32XC+Ta82Xyv8b3xW+pWbsZzYCzUsZXDe/xWxg1rndXh2BIrmcYf9BMiv9ZJIojJXfuLCeRXl550tDzaMFC0rQ/T5pZjs/lQemtg92MnxnEDi5nhuvDwM4Q8eqCTOXc4BCE7iyIHv+B7rx+0x99ytMh5BSIIGyWTfgTot/AjGVm5aRKJSRFgPBm9N comment with whitespace",
-  "url": "http://localhost:3000/api/v1/user/keys/1",
-  "title": "local",
-  "created_at": "2015-11-18T15:05:43-05:00"
-}
 ```
 
 ## Create a public key
@@ -112,6 +112,14 @@ Content-Type: application/json
   "title": "local2",
   "created_at": "2015-11-18T21:18:55.292816433-05:00"
 }
+```
+
+## Create a public key for user
+
+:bangbang: This API must be called by site admin.
+
+```
+POST /users/:username/keys
 ```
 
 ## Delete a public key
