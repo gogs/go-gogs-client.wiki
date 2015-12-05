@@ -51,7 +51,7 @@ The following list syncs with `develop` branch of Gogs (`[-]` means planned but 
     - [x] Public Keys
 - [x] Administration
     - [-] Stats
-    - [ ] Users
+    - [x] Users
     - [ ] Organizations
     - [ ] Repositories
     - [ ] Authentications
