@@ -129,7 +129,7 @@ PATCH /repos/:username/:reponame/hooks/:id
 |----|----|-----------|
 |config|object|**Required** Key/value pairs to provide settings for this hook|
 |events|array|Determines what events the hook is triggered for. Default: `["push"]`|
-|active|bool|Determines whether the hook is actually triggered on pushes. Ignore this field to leave it unchanged|
+|active|bool|Active or deactive the hook is actually triggered on pushes. Ignore this field to leave it unchanged|
 
 ##### Example
 
