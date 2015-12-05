@@ -114,14 +114,6 @@ Content-Type: application/json
 }
 ```
 
-## Create a public key for user
-
-:bangbang: This API must be called by site admin.
-
-```
-POST /users/:username/keys
-```
-
 ## Delete a public key
 
 ```
