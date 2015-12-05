@@ -4,6 +4,59 @@ This is a set of documents which describes Gogs API usage, since it's still in e
 
 1. Content of documentation and APIs are subject to change.
 2. We do not provide documentation in other languages.
+3. Aim to be format similar to [GitHub v3 APIs](https://developer.github.com/v3/).
+
+### Implementation Status
+
+The following list syncs with `develop` branch of Gogs (`[-]` means planned but feature itself has not been implemented yet in Gogs).
+
+- [x] Activity
+    - [ ] Feeds
+    - [-] Notifications
+    - [ ] Starring
+    - [ ] Watching
+- [-] Gists
+- [ ] Git Data
+    - [ ] Blobs
+    - [ ] Commits
+    - [ ] References
+    - [ ] Tags
+    - [ ] Trees
+- [ ] Issues
+    - [ ] Assignees
+    - [ ] Comments
+    - [ ] Labels
+    - [ ] Milestones
+- [x] Miscellaneous
+    - [ ] Gitignore
+    - [x] Markdown
+- [ ] Organizations
+    - [ ] Members
+    - [ ] Teams
+    - [ ] Webhooks
+- [ ] Pull Requests
+    - [-] Review Comments
+- [ ] Repositories
+    - [ ] Collaborators
+    - [-] Comments
+    - [ ] Commits
+    - [x] Contents
+    - [x] Deploy Keys
+    - [ ] Forks
+    - [ ] Releases
+    - [ ] Webhooks
+- [x] Users
+    - [ ] Emails
+    - [ ] Followers
+    - [x] Public Keys
+- [x] Administration
+    - [-] Stats
+    - [ ] Users
+    - [ ] Organizations
+    - [ ] Repositories
+    - [ ] Authentications
+    - [-] Configuration
+    - [ ] Notices
 
 If you have any questions or concern, please [file an issue](https://github.com/gogits/go-gogs-client/issues/new). :blush:
 
