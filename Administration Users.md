@@ -67,7 +67,7 @@ PATCH /admin/users/:username
 |allow_git_hook|bool|Allow or disallow the user for using Git hooks. Ignore this field to leave it unchanged|
 |allow_import_local|bool|Allow or disallow the user for importing local repositories. Ignore this field to leave it unchanged|
 
-##### Exampleer
+##### Example
 
 ```json
 {
