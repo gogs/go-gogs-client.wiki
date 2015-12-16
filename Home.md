@@ -46,7 +46,7 @@ The following list syncs with `develop` branch of Gogs (`[-]` means planned but 
     - [ ] Releases
     - [ ] Webhooks
 - [x] Users
-    - [ ] Emails
+    - [x] Emails
     - [ ] Followers
     - [x] Public Keys
 - [x] Administration
