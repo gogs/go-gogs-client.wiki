@@ -30,7 +30,7 @@ The following list syncs with `develop` branch of Gogs (`[-]` means planned but 
 - [x] Miscellaneous
     - [ ] Gitignore
     - [x] Markdown
-- [ ] Organizations
+- [x] Organizations
     - [ ] Members
     - [ ] Teams
     - [ ] Webhooks
