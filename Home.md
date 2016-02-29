@@ -89,6 +89,10 @@ $ curl -H "Authorization: token ACCESS-TOKEN" https://try.gogs.io/api/v1/user/re
 $ curl https://try.gogs.io/api/v1/user/repos?token=ACCESS-TOKEN
 ```
 
+#### Other Implementations
+
+- [Android](https://github.com/unfoldingWord-dev/android-gogs-client)
+
 ### Notes
 
 - The style of documentation is heavily influenced by [GitHub Developer](https://developer.github.com/).
