@@ -288,7 +288,7 @@ Content-Type: application/json
 Get information of a single repository.
 
 ```
-GET /repos/:owner/:reponame
+GET /repos/:owner/:repo
 ```
 
 ##### Response
@@ -327,7 +327,7 @@ Content-Type: application/json
 Deleting a repository requires owner access of repository.
 
 ```
-DELETE /repos/:owner/:reponame
+DELETE /repos/:owner/:repo
 ```
 
 ##### Response
@@ -339,7 +339,7 @@ Status: 204 No Content
 ## List Branches
 
 ```
-GET /repos/:owner/:reponame/branches
+GET /repos/:owner/:repo/branches
 ```
 
 ##### Response
@@ -383,7 +383,7 @@ Content-Type: application/json
 ## Get Branch
 
 ```
-GET /repos/:owner/:reponame/branches/:branch
+GET /repos/:owner/:repo/branches/:branch
 ```
 
 ##### Response
