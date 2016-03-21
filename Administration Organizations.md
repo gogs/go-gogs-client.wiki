@@ -46,3 +46,43 @@ Content-Type: application/json
   "location": "USA"
 }
 ```
+
+## Create team of an organization
+
+```
+POST /admin/orgs/:orgname/teams
+```
+
+##### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|name|string|**Required** Team name|
+|description|string|Description to the team|
+|permission|string|Team permission, can be `read`, `write` or `admin`, default is `read`|
+
+##### Example
+
+```json
+{
+  "name": "new-team",
+  "description": "A new team created by API",
+  "permission": "write"
+}
+```
+
+##### Response
+
+```
+Status: 201 Created
+Content-Type: application/json
+```
+
+```json
+{
+  "id": 12,
+  "name": "new-team",
+  "description": "A new team created by API",
+  "permission": "write"
+}
+```
