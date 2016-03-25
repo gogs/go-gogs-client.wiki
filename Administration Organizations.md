@@ -86,3 +86,27 @@ Content-Type: application/json
   "permission": "write"
 }
 ```
+
+## Add team membership
+
+```
+PUT /admin/orgs/:orgname/teams/:teamid/memberships/:username
+```
+
+##### Response
+
+```
+Status: 204 No Content
+```
+
+## Remove team membership
+
+```
+DELETE /admin/orgs/:orgname/teams/:teamid/memberships/:username
+```
+
+##### Response
+
+```
+Status: 204 No Content
+```
