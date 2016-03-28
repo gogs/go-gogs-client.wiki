@@ -90,7 +90,7 @@ Content-Type: application/json
 ## Add team membership
 
 ```
-PUT /admin/orgs/:orgname/teams/:teamid/memberships/:username
+PUT /admin/teams/:teamid/members/:username
 ```
 
 ##### Response
@@ -102,7 +102,31 @@ Status: 204 No Content
 ## Remove team membership
 
 ```
-DELETE /admin/orgs/:orgname/teams/:teamid/memberships/:username
+DELETE /admin/teams/:teamid/members/:username
+```
+
+##### Response
+
+```
+Status: 204 No Content
+```
+
+## Add or update team repository
+
+```
+PUT /admin/teams/:teamid/repos/:reponame
+```
+
+##### Response
+
+```
+Status: 204 No Content
+```
+
+## Remove team repository
+
+```
+DELETE /admin/teams/:teamid/repos/:reponame
 ```
 
 ##### Response
