@@ -153,6 +153,7 @@ POST /repos/:owner/:repo/issues
 |assignee|string|Username for the user that this issue should be assigned to. *NOTE: Only users with write access can set the assignee for new issues. The assignee is silently dropped otherwise.*|
 |milestone|int|The **ID** of the milestone to associate this issue with. *NOTE: Only users with write access can set the milestone for new issues. The milestone is silently dropped otherwise.*|
 |labels|array of int|Labels **ID** to associate with this issue. *NOTE: Only users with write access can set labels for new issues. Labels are silently dropped otherwise.*|
+|closed|bool|Indicate initial issue state as closed (`true`) or open (`false`). The default is `false`.|
 
 ##### Example
 
