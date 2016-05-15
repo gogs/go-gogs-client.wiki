@@ -180,4 +180,4 @@ PATCH /repos/:owner/:repo/issues/:index
 
 ##### Parameters
 
-Same as create issue, leave value empty to remind unchanged.
+Same as create issue, leave value empty to remain unchanged.
