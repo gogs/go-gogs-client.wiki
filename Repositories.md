@@ -169,7 +169,7 @@ POST /org/:org/repos
 
 ##### Litte notes on README template
 
-If you have created file on your corresponding `custom/readme/My README`, then use "My README".
+If you have created file on your corresponding `custom/conf/readme/My README`, then use "My README".
 
 Currently, you can use following placeholder for corresponding values of repository:
 
