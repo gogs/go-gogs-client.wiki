@@ -98,6 +98,8 @@ Content-Type: application/json
 DELETE /repos/:username/:reponame/keys/:id
 ```
 
+#### Response
+
 ```
 Status: 204 No Content
 ```
