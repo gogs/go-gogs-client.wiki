@@ -25,7 +25,7 @@ The following list syncs with `develop` branch of Gogs (`[-]` means planned but 
 - [ ] Issues
     - [ ] Assignees
     - [ ] Comments
-    - [ ] Labels
+    - [x] Labels
     - [ ] Milestones
 - [x] Miscellaneous
     - [ ] Gitignore
