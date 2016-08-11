@@ -75,6 +75,29 @@ Content-Type: application/json
 }
 ```
 
+## Get the authenticated user
+
+```
+GET /user
+```
+
+##### Response
+
+```
+Status: 200 OK
+Content-Type: application/json
+```
+
+```json
+{
+  "id": 1,
+  "username": "unknwon",
+  "full_name": "",
+  "email": "u@gogs.io",
+  "avatar_url": "/avatars/1"
+}
+```
+
 ## List access tokens for a user
 
 List access tokens requires that you are authenticated via basic authentication.
