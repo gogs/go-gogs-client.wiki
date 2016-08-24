@@ -167,3 +167,15 @@ Content-Type: application/json
   "created_at": "2015-08-29T11:31:22+08:00"
 }
 ```
+
+## Delete a hook
+
+```
+DELETE /repos/:username/:reponame/hooks/:id
+```
+
+##### Response
+
+```
+Status: 204 No Content
+```
