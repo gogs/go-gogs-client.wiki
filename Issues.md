@@ -148,7 +148,7 @@ POST /repos/:owner/:repo/issues
 
 |Name|Type|Description|
 |----|----|-----------|
-|title|string|**Required** The title of the issue|
+|title|string|The title of the issue|
 |body|string|The contents of the issue|
 |assignee|string|Username for the user that this issue should be assigned to. *NOTE: Only users with write access can set the assignee for new issues. The assignee is silently dropped otherwise.*|
 |milestone|int|The **ID** of the milestone to associate this issue with. *NOTE: Only users with write access can set the milestone for new issues. The milestone is silently dropped otherwise.*|
@@ -180,4 +180,12 @@ PATCH /repos/:owner/:repo/issues/:index
 
 ##### Parameters
 
-Same as create issue, leave value empty to remain unchanged.
+Leave value empty to remain unchanged.
+
+|Name|Type|Description|
+|----|----|-----------|
+|title|string|The title of the issue|
+|body|string|The contents of the issue|
+|assignee|string|Username for the user that this issue should be assigned to. *NOTE: Only users with write access can set the assignee for new issues. The assignee is silently dropped otherwise.*|
+|milestone|int|The **ID** of the milestone to associate this issue with. *NOTE: Only users with write access can set the milestone for new issues. The milestone is silently dropped otherwise.*|
+|state|string|Either "open" or "closed"|
