@@ -65,6 +65,45 @@ Content-Type: application/json
 ]
 ```
 
+## List comments of an issue for a given repository
+
+Issue comments are ordered by ascending ID.
+
+```
+GET /repos/:username/:reponame/issues/comments
+```
+
+##### Parameters
+
+| Name | Type | Description |
+| --- | --- | --- |
+| since | string | Only comments updated at or after this time are returned. This is a timestamp in RFC3339 format: `2006-01-02T15:04:05Z07:00` |
+
+##### Response
+
+```
+Status: 200 OK
+Content-Type: application/json
+```
+
+``` json
+[
+  {
+    "id": 74,
+    "user": {
+      "id": 1,
+      "username": "unknwon",
+      "full_name": "无闻",
+      "email": "u@gogs.io",
+      "avatar_url": "http://localhost:3000/avatars/1"
+    },
+    "body": "what?",
+    "created_at": "2016-08-26T11:58:18-07:00",
+    "updated_at": "2016-08-26T11:58:18-07:00"
+  }
+]
+```
+
 ## Create a comment
 
 ```
@@ -119,3 +158,15 @@ PATCH /repos/:username/:reponame/issues/:index/comments/:id
 |Name|Type|Description|
 |----|----|-----------|
 |body|string|**Required** The contents of the comment.|
+
+## Delete a Issue-comment
+
+```
+DELETE /repos/:username/:reponame/issues/:index/comments/:id
+```
+
+#### Response
+
+```
+Status: 204 No Content
+```
