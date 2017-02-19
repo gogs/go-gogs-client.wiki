@@ -22,7 +22,7 @@ POST /admin/users/:username/orgs
 {
   "username": "gogs2",
   "full_name": "Gogs2",
-  "description": "Gogs(Go Git Service) is a painless self-hosted Git Service.",
+  "description": "Gogs is a painless self-hosted Git Service.",
   "website": "https://gogs.io",
   "location": "USA"
 }
@@ -41,7 +41,7 @@ Content-Type: application/json
   "username": "gogs2",
   "full_name": "Gogs2",
   "avatar_url": "/avatars/7",
-  "description": "Gogs(Go Git Service) is a painless self-hosted Git Service.",
+  "description": "Gogs is a painless self-hosted Git Service.",
   "website": "https://gogs.io",
   "location": "USA"
 }

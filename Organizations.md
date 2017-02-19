@@ -22,7 +22,7 @@ Content-Type: application/json
     "username": "gogs",
     "full_name": "Gogs",
     "avatar_url": "/avatars/6",
-    "description": "Gogs(Go Git Service) is a painless self-hosted Git Service.",
+    "description": "Gogs is a painless self-hosted Git Service.",
     "website": "https://gogs.io",
     "location": "USA"
   }
@@ -51,7 +51,7 @@ Content-Type: application/json
     "username": "gogs",
     "full_name": "Gogs",
     "avatar_url": "/avatars/6",
-    "description": "Gogs(Go Git Service) is a painless self-hosted Git Service.",
+    "description": "Gogs is a painless self-hosted Git Service.",
     "website": "https://gogs.io",
     "location": "USA"
   }
@@ -77,7 +77,7 @@ Content-Type: application/json
   "username": "gogs",
   "full_name": "Gogs",
   "avatar_url": "/avatars/6",
-  "description": "Gogs(Go Git Service) is a painless self-hosted Git Service.",
+  "description": "Gogs is a painless self-hosted Git Service.",
   "website": "https://gogs.io",
   "location": "USA"
 }
@@ -103,7 +103,7 @@ PATCH /orgs/:org
 ```json
 {
   "full_name": "Gogs2",
-  "description": "Gogs(Go Git Service) is a painless self-hosted Git Service.",
+  "description": "Gogs is a painless self-hosted Git Service.",
   "website": "https://gogs.io",
   "location": "USA"
 }
@@ -122,7 +122,7 @@ Content-Type: application/json
   "username": "gogs",
   "full_name": "Gogs2",
   "avatar_url": "/avatars/6",
-  "description": "Gogs(Go Git Service) is a painless self-hosted Git Service.",
+  "description": "Gogs is a painless self-hosted Git Service.",
   "website": "https://gogs.io",
   "location": "USA"
 }

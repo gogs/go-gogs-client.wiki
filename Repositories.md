@@ -141,6 +141,22 @@ Content-Type: application/json
 ]
 ```
 
+## List user repositories
+
+List public repositories for the specified user.
+
+```
+GET /users/:username/repos
+```
+
+## List organization repositories
+
+List repositories that are accessible to the authenticated user.
+
+```
+GET /orgs/:orgname/repos
+```
+
 ## Create
 
 Create a new repository for the authenticated user.
