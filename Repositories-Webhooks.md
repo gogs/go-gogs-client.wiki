@@ -86,7 +86,13 @@ Here’s how you can create a hook that posts payloads in JSON format:
     },
     "events": [
         "create",
-        "push"
+        "delete",
+        "fork",
+        "push",
+        "issues",
+        "issue_comment",
+        "pull_request",
+        "release",
     ],
     "active": true
 }
