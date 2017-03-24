@@ -424,3 +424,17 @@ Content-Type: application/json
    }
 }
 ```
+
+## Mirror Sync
+
+Add mirror repository to sync queue on behalf of the authenticated user. If the repository is not a mirror, 404 will be returned.
+
+```
+POST /repos/:owner/:repo/mirror-sync
+```
+
+##### Response
+
+```
+Status: 202 Accepted
+```
