@@ -12,7 +12,7 @@ GET /repos/:username/:reponame/issues/:index/comments
 
 |Name|Type|Description|
 |----|----|-----------|
-|since|string|Only comments updated at or after this time are returned. This is a timestamp in RFC3339 format: `2006-01-02T15:04:05Z07:00`|
+|since|string|Only comments updated at or after this time are returned. This is a timestamp in RFC3339 format: `2006-01-02T15:04:05Z07:00`, e.g. `2017-06-27T15:04:05-04:00`|
 
 ##### Response
 
