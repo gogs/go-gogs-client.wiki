@@ -60,6 +60,10 @@ The following list syncs with `develop` branch of Gogs (`[-]` means planned but 
 
 If you have any questions or concern, please [file an issue](https://github.com/gogits/go-gogs-client/issues/new). :blush:
 
+### Installation 
+
+The API is preinstalled with the base Gogs deployment. See [current version](https://github.com/gogits/go-gogs-client/wiki/Home/_edit#current-version) and [api source](https://github.com/gogits/gogs/tree/master/routes/api) for more details.
+
 ### Current Version
 
 All Gogs APIs are under **v1** using request path prefix `/api/v1`.
