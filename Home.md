@@ -62,7 +62,7 @@ If you have any questions or concern, please [file an issue](https://github.com/
 
 ### Installation 
 
-The API is preinstalled with the base Gogs deployment. See [current version](https://github.com/gogits/go-gogs-client/wiki/Home/_edit#current-version) and [api source](https://github.com/gogits/gogs/tree/master/routes/api) for more details.
+The API is preinstalled with the base Gogs deployment. See [current version](#current-version) and [api source](https://github.com/gogits/gogs/tree/master/routes/api) for more details.
 
 ### Current Version
 
