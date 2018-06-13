@@ -13,6 +13,7 @@ GET /repos/search
 |q|string|**Required** Keyword of username|
 |uid|int|User ID to specify search whose repositories. Default is **0** and search all repositories|
 |limit|int|Limit number of search results. Default is **10**|
+|page|int|Page number. Default is **1**|
 
 ##### Example
 
