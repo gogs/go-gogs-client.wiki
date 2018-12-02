@@ -426,6 +426,39 @@ Content-Type: application/json
 }
 ```
 
+## Edit Issue Tracker
+
+```
+PATCH /repos/:owner/:repo/issue-tracker
+```
+
+##### Parameters
+
+|Name|Type|Description|
+|----|----|-----------|
+|`enable_issues`|bool|Enable issue tracker for the repository. Ignore this field to leave it unchanged|
+|`enable_external_tracker`|bool|Enable external issue tracker for the repository. Ignore this field to leave it unchanged|
+|`external_tracker_url`|string|The URL of the external issue tracker. Ignore this field to leave it unchanged|
+|`tracker_url_format`|string|The URL format of the external issue tracker. Ignore this field to leave it unchanged|
+|`tracker_issue_style`|string|The naming style of the issue, can be `numeric` or `alphanumeric`. Ignore this field to leave it unchanged|
+
+##### Example
+
+```json
+{
+  "enable_issues": true,
+  "enable_external_tracker": true,
+  "external_tracker_url": "https://github.com/gogs/gogs/issues",
+  "tracker_url_format": "https://github.com/gogs/{repo}/issues/{index}"
+}
+```
+
+##### Response
+
+```
+Status: 204 No Content
+```
+
 ## Mirror Sync
 
 Add mirror repository to sync queue on behalf of the authenticated user. If the repository is not a mirror, 404 will be returned.
