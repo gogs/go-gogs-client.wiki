@@ -4,15 +4,15 @@ This is a set of documents which describes Gogs API usage, since it's still in e
 
 1. Content of documentation and APIs are subject to change.
 2. We do not provide documentation in other languages.
-3. Aim to be format similar to [GitHub v3 APIs](https://developer.github.com/v3/).
+3. Aim to be format similar to [GitHub REST API v3](https://developer.github.com/v3/).
 
 ### Implementation Status
 
-The following list syncs with `develop` branch of Gogs (`[-]` means planned but feature itself has not been implemented yet in Gogs).
+The following list syncs with `develop` branch of Gogs.
 
 - [x] Activity
     - [ ] Feeds
-    - [-] Notifications
+    - [ ] Notifications
     - [ ] Starring
     - [ ] Watching
 - [-] Gists
@@ -35,10 +35,10 @@ The following list syncs with `develop` branch of Gogs (`[-]` means planned but 
     - [ ] Teams
     - [ ] Webhooks
 - [ ] Pull Requests
-    - [-] Review Comments
+    - [ ] Review Comments
 - [ ] Repositories
     - [ ] Collaborators
-    - [-] Comments
+    - [ ] Comments
     - [ ] Commits
     - [x] Contents
     - [x] Deploy Keys
@@ -50,12 +50,12 @@ The following list syncs with `develop` branch of Gogs (`[-]` means planned but 
     - [x] Followers
     - [x] Public Keys
 - [x] Administration
-    - [-] Stats
+    - [ ] Stats
     - [x] Users
     - [ ] Organizations
     - [ ] Repositories
     - [ ] Authentications
-    - [-] Configuration
+    - [ ] Configuration
     - [ ] Notices
 
 If you have any questions or concern, please [file an issue](https://github.com/gogits/go-gogs-client/issues/new). :blush:
