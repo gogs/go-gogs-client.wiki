@@ -5,7 +5,7 @@ Create a plain text file then move to directory custom/conf/readme/README and re
 You can put multiple versions in there, not just one README template, but as many as you like, just put them in there, a README2 or whathaveyou. They will appear as choices in the dropdown menu.
 
 Also note that the README template supports four basic placeholders. 
-Currently, you can use following placeholder for corresponding values of repository:
+Currently, you can use following placeholders, for corresponding values of the repository:
 
 - `{Name}`: Repository name
 - `{Description}`: Repository description
