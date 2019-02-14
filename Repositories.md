@@ -16,5 +16,5 @@ repo name is: {Name}
 You can get the development version of this repo via `git clone {CloneURL.SSH}` or `git clone {CloneURL.HTTPS}`
 
 
-Note that if you have created file on your corresponding `custom/conf/readme/My README`, then use "My README".
+
 
