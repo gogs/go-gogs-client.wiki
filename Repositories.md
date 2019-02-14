@@ -11,7 +11,7 @@ Currently, you can use following placeholder for corresponding values of reposit
 - `{CloneURL.HTTPS}`: Repository HTTP/HTTPS clone address
 
 It works like so:
-# repo name is: {Name}
+repo name is: {Name}
 {Description}
 You can get the development version of this repo via `git clone {CloneURL.SSH}` or `git clone {CloneURL.HTTPS}`
 
